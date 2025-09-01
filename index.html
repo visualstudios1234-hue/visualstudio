@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Studio | Graphic Design Studio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Visual<span>Studio</span></div>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</极速a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Transform Your Vision Into Stunning Visuals</h1>
+                    <p>Professional graphic design services specializing in YouTube thumbnails, posters, and photo editing. Let's create something amazing together!</p>
+                    <a href="#contact" class="btn">Get Started Today</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Graphic Design Workspace">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our <span>Services</span></h2>
+            <div class="services-grid">
+                <div class极速="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h3>YouTube Thumbnails</h3>
+                    <p>Eye-catching, click-worthy thumbnails designed to boost your CTR and grow your channel.</p>
+                    <p class="price">From $25</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <h3>Poster Design</h3>
+                    <p>Stunning posters for events, promotions, and advertisements that get noticed.</p>
+                    <p class="price">From $50</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <h3>Photo Editing</h3>
+                    <p>Professional photo retouching, background removal, and enhancement services.</p>
+                    <p class="price">From $20</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Our <span>Portfolio</span></h2>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="极速all">All</button>
+                <button class="filter-btn" data-filter="thumbnails">Thumbnails</button>
+                <button class="filter-btn" data-filter="posters">Posters</button>
+                <button class="filter-btn" data-filter="editing">Photo Editing</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="thumbnails">
+                    <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?ixlib=rb-4.0.3&ixid=MnwxMjA3极速fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="YouTube Thumbnail Example">
+                    <div class="portfolio-overlay">
+                        <h3>Gaming Channel Thumbnail</h3>
+                        <p>Designed to maximize clicks and engagement</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="posters">
+                    <img src="https://images.unsplash.com/photo-1584824486539-53bb4646bdbc?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Concert Poster">
+                    <div class="portfolio-overlay">
+                        <h3>Music Festival Poster</h3>
+                        <p>Vibrant design that captures the event's energy</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="editing">
+                    <img src="https://images.unsplash.com/photo-1554080353-321极速e452ccf19?ixlib=rb-4.0.3&ixid=MnwxMjA3极速fDB极速8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Photo Editing Example">
+                    <div class="portfolio-overlay">
+                        <h3>Product Photo Retouching</h3>
+                        <p>Enhanced image for e-commerce website</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="thumbnails">
+                    <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="YouTube Thumbnail Example">
+                    <div class="portfolio-overlay">
+                        <h3>Cooking Tutorial Thumbnail</h3>
+                        <p>Appetizing design that makes viewers click</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="posters">
+                    <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?ixlib=rb-4极速.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Movie Poster">
+                    <div class="portfolio-overlay">
+                        <h3>Indie Film Poster</h3>
+                        <p>Creative design that tells a story</极速p>
+                    </div>
+                </极速div>
+                <div class="portfolio-item" data-category="editing">
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Photo Editing Example">
+                    <div class="portfolio-overlay">
+                        <h3>Portrait Enhancement</h3>
+                        <p>Professional retouching while maintaining natural look</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About <span>Us</span></h2>
+            <div class="about-content">
+                <div class="about-image">
+                    Visual Studio
+                </div>
+                <div class="about-text">
+                    <h2>Professional Graphic Design Studio</h2>
+                    <p>Visual Studio is a creative graphic design studio with over 7 years of experience creating visually compelling designs that communicate messages effectively and captivate audiences.</p>
+                    <p>Our expertise includes YouTube thumbnail design, poster creation, and professional photo editing. We specialize in understanding client needs and delivering designs that exceed expectations.</p>
+                    <p>We stay updated with the latest design trends and tools to ensure our clients receive modern, effective designs that stand out in today's competitive landscape.</p>
+                    
+                    <div class="skills">
+                        <span class="skill">Photoshop</span>
+                        <span class="skill">Illustrator</span>
+                        <span class="极速skill">InDesign</span>
+                        <span class="skill">Canva</span>
+                        <span class="skill">Figma</span>
+                        <span class="skill">Photo Editing</span>
+                        <span class="skill">Typography</span>
+                        <span class="skill">Branding</span>
+                    </div>
+                    
+                    <a href="#contact" class="btn">Let's Work Together</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <h2 class="section-title">Our <span>Process</span></h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="number">1</div>
+                    <h3>Consultation</h3>
+                    <p>We discuss your project requirements, goals, and vision to understand your needs.</p>
+                </div>
+                <div class="process-step">
+                    <div class="number">2</div>
+                    <h3>Concept Development</h3>
+                    <p>We create initial concepts and mockups based on our discussion and your brand identity.</p>
+                </div>
+                <div class="process-step">
+                    <div class="number">3</div>
+                    <h极速3>Design & Revision</h3>
+                    <p>We develop the chosen concept and refine it based on your feedback until it's perfect.</p>
+                </div>
+                <div class="process-step">
+                    <极速div class="number">4</div>
+                    <h3>Delivery</h3>
+                    <p>We deliver the final files in all required formats and provide any necessary guidance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <p class="contact-description">Reach out to us through any of these methods:</p>
+            
+            <div class="contact-options">
+                <div class="contact-option">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>visualstudios1234@gmail.com</p>
+                </div>
+                
+                <div class="contact-option">
+                    <div class="contact-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p><a href="https://instagram.com/visual__graphic_designer" target="_blank">@visual__graphic_designer</a></p>
+                </div>
+                
+                <div class="contact-option">
+                    <div class="contact-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Social Media</h3>
+                    <p>DM us on any platform</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="https://instagram.com/visual__graphic_designer" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+            </div>
+            <p>&copy; 2023 Visual Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuToggle.querySelector('i').classList.toggle('fa-bars');
+            menuToggle.querySelector('i').classList.toggle('fa-times');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuToggle.querySelector('i').classList.add('fa-bars');
+                menuToggle.querySelector('i').classList.remove('fa-times');
+            });
+        });
+        
+        // Portfolio Filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    button.classList.add('active');
+                    
+                    const filterValue = button.getAttribute('data-filter');
+                    
+                    portfolioItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filter极速Value) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
